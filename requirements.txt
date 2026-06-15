@@ -1,0 +1,65 @@
+# ── Core ─────────────────────────────────────────────────────
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+uvloop==0.20.0
+python-dotenv==1.0.1
+pydantic==2.8.2
+pydantic-settings==2.4.0
+python-multipart==0.0.9
+aiofiles==24.1.0
+orjson==3.10.7
+
+# ── Auth ─────────────────────────────────────────────────────
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# ── Database ─────────────────────────────────────────────────
+sqlalchemy[asyncio]==2.0.35
+asyncpg==0.29.0
+alembic==1.13.3
+
+# ── Cache / Queue ─────────────────────────────────────────────
+redis==5.0.8
+celery==5.4.0
+kombu==5.3.4
+
+# ── Vector DB ────────────────────────────────────────────────
+qdrant-client==1.11.3
+fastembed==0.3.6                  # local embeddings, no API
+
+# ── LLM Providers ────────────────────────────────────────────
+openai==1.51.0                    # OpenAI GPT + Qwen via Ollama
+anthropic==0.36.0                 # Claude
+google-generativeai==0.8.3        # Gemini
+
+# ── STT ──────────────────────────────────────────────────────
+faster-whisper==1.0.3
+
+# ── TTS ──────────────────────────────────────────────────────
+TTS==0.22.0                       # XTTS-v2 (Coqui)
+kokoro>=0.8.4                     # Kokoro-82M
+soundfile==0.12.1
+librosa==0.10.2
+# elevenlabs==1.4.1               # Optional: premium TTS
+
+# ── Telephony ────────────────────────────────────────────────
+twilio==9.2.3
+# plivo==4.50.0                   # Optional
+# livekit==1.0.5                  # For LiveKit WebRTC
+
+# ── Web crawling / KB ────────────────────────────────────────
+httpx==0.27.2
+trafilatura==1.9.0
+pymupdf==1.24.9                   # PDF parsing
+
+# ── Billing ──────────────────────────────────────────────────
+stripe==10.9.0
+
+# ── Storage ──────────────────────────────────────────────────
+boto3==1.35.0
+
+# ── Utils ────────────────────────────────────────────────────
+python-dateutil==2.9.0
+pytz==2024.1
+tenacity==9.0.0
+rich==13.8.0
